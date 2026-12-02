@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="344" viewBox="0 0 880 344" role="img" aria-labelledby="t d">
+<title id="t">VMD, software engineer</title>
+<desc id="d">VMD, software engineer. I build software for hotels, restaurants and businesses, from the database up. 1,771 contributions in the last year. Stack: TypeScript · NestJS · Next.js · React · PostgreSQL · AWS. Around a core: Hotels, Restaurants, Events, Payroll, CRM, Voice AI, Banking.</desc>
+<style>
+  .sans{font-family:'Segoe UI Variable Display','Segoe UI',-apple-system,BlinkMacSystemFont,'Inter','Helvetica Neue',Arial,sans-serif}
+  .mono{font-family:ui-monospace,'SF Mono','Cascadia Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace}
+  .caps{text-transform:uppercase;letter-spacing:.2em}
+
+  @keyframes rise{from{transform:translateY(12px);opacity:0}to{transform:none;opacity:1}}
+  @keyframes fade{from{opacity:0}to{opacity:1}}
+  @keyframes pop{0%{transform:scale(.6);opacity:0}70%{transform:scale(1.06);opacity:1}100%{transform:scale(1);opacity:1}}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  @keyframes spinBack{to{transform:rotate(-360deg)}}
+  @keyframes drift{from{transform:translate(0,0)}to{transform:translate(-10px,6px)}}
+  @keyframes drift2{from{transform:translate(0,0)}to{transform:translate(6px,-6px)}}
+  @keyframes breathe{0%,100%{transform:scale(1);opacity:.9}50%{transform:scale(1.12);opacity:.55}}
+  @keyframes flow{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+  @keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
+  @keyframes eq{0%,100%{transform:scaleY(.35)}50%{transform:scaleY(1)}}
+  .rise{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
+  .fade{animation:fade .8s ease-out both}
+  .pop{transform-box:fill-box;transform-origin:center;animation:pop .55s cubic-bezier(.3,1.3,.5,1) both}
+  .blink{animation:blink 1.6s ease-in-out infinite}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
+  .a{animation:drift 14s ease-in-out infinite alternate}
+  .b{animation:drift2 17s ease-in-out infinite alternate}
+  .ring1{transform-box:fill-box;transform-origin:center;animation:spin 90s linear infinite}
+  .ring2{transform-box:fill-box;transform-origin:center;animation:spinBack 130s linear infinite}
+  .halo{transform-box:fill-box;transform-origin:center;animation:breathe 4s ease-in-out infinite}
+  .flow{stroke-dasharray:7 93;animation:flow 2.8s linear infinite}</style>
+<defs>
+  
+  <radialGradient id="ga">
+    <stop offset="0" stop-color="#8b7bff" stop-opacity="0.34"/>
+    <stop offset="1" stop-color="#8b7bff" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="gb">
+    <stop offset="0" stop-color="#2fd4b0" stop-opacity="0.272"/>
+    <stop offset="1" stop-color="#2fd4b0" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="gc">
+    <stop offset="0" stop-color="#2fd4b0" stop-opacity="0.119"/>
+    <stop offset="1" stop-color="#2fd4b0" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="halo">
+    <stop offset="0" stop-color="#8b7bff" stop-opacity="0.55"/>
+    <stop offset="1" stop-color="#8b7bff" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="rgba(255,255,255,0.06)"/></pattern>
+  <radialGradient id="dotsFade" cx="666" cy="172" r="190" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#fff"/><stop offset=".6" stop-color="#fff" stop-opacity=".6"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </radialGradient>
+  <mask id="dotsMask"><rect width="880" height="344" fill="url(#dotsFade)"/></mask>
+  <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#eef1ff"/><stop offset=".5" stop-color="#8b7bff"/><stop offset="1" stop-color="#2fd4b0"/>
+  </linearGradient>
+  <linearGradient id="core" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#8b7bff"/><stop offset="1" stop-color="#2fd4b0"/>
+  </linearGradient></defs>
+
+<circle cx="666" cy="172" r="158" fill="url(#ga)" class="a"/>
+<circle cx="790" cy="246" r="84" fill="url(#gb)" class="b"/>
+<circle cx="170" cy="112" r="100" fill="url(#gc)" class="b"/>
+<rect width="880" height="344" fill="url(#dots)" mask="url(#dotsMask)"/>
+
+<text x="48" y="62" class="sans caps fade" font-size="12" font-weight="700" fill="#2fd4b0">Software engineer</text>
+<text x="44" y="140" class="sans rise" style="animation-delay:0.10s" font-size="86" font-weight="800" letter-spacing="-1" fill="url(#name)">VMD</text>
+<text x="48" y="182" class="sans rise" style="animation-delay:0.20s" font-size="19" font-weight="600" fill="#eef1ff">I build software for hotels, restaurants</text>
+<text x="48" y="208" class="sans rise" style="animation-delay:0.30s" font-size="19" font-weight="600" fill="#a3abc6">and businesses, from the database up.</text>
+
+<g class="rise" style="animation-delay:0.45s">
+  <circle cx="53" cy="243" r="4.5" fill="#3ee08f" class="blink"/>
+  <text x="66" y="247.5" class="sans" font-size="13.5" font-weight="500" fill="#eef1ff">1,771 contributions in the last year</text>
+</g>
+<text x="48" y="290" class="mono fade" style="animation-delay:0.60s" font-size="12" fill="#a3abc6">TypeScript · NestJS · Next.js · React · PostgreSQL · AWS</text>
+
+<circle cx="666" cy="172" r="76" fill="none" stroke="rgba(255,255,255,0.13)" stroke-dasharray="2 7" class="ring1"/>
+<circle cx="666" cy="172" r="128" fill="none" stroke="rgba(255,255,255,0.13)" stroke-dasharray="2 9" class="ring2"/>
+<g class="fade" style="animation-delay:0.90s">
+  <path d="M666 58 L666 172" pathLength="100" stroke="rgba(255,255,255,0.13)" stroke-width="1" fill="none"/>
+  <path d="M666 58 L666 172" pathLength="100" stroke="#ffb547" stroke-width="2.2" stroke-linecap="round" fill="none" class="flow" style="animation-delay:1.20s"/>
+  <path d="M786 104 L666 172" pathLength="100" stroke="rgba(255,255,255,0.13)" stroke-width="1" fill="none"/>
+  <path d="M786 104 L666 172" pathLength="100" stroke="#ff6b9a" stroke-width="2.2" stroke-linecap="round" fill="none" class="flow" style="animation-delay:1.60s"/>
+  <path d="M812 214 L666 172" pathLength="100" stroke="rgba(255,255,255,0.13)" stroke-width="1" fill="none"/>
+  <path d="M812 214 L666 172" pathLength="100" stroke="#8b7bff" stroke-width="2.2" stroke-linecap="round" fill="none" class="flow" style="animation-delay:2.00s"/>
+  <path d="M734 290 L666 172" pathLength="100" stroke="rgba(255,255,255,0.13)" stroke-width="1" fill="none"/>
+  <path d="M734 290 L666 172" pathLength="100" stroke="#2fd4b0" stroke-width="2.2" stroke-linecap="round" fill="none" class="flow" style="animation-delay:2.40s"/>
+  <path d="M598 292 L666 172" pathLength="100" stroke="rgba(255,255,255,0.13)" stroke-width="1" fill="none"/>
+  <path d="M598 292 L666 172" pathLength="100" stroke="#ffb547" stroke-width="2.2" stroke-linecap="round" fill="none" class="flow" style="animation-delay:2.80s"/>
+  <path d="M526 222 L666 172" pathLength="100" stroke="rgba(255,255,255,0.13)" stroke-width="1" fill="none"/>
+  <path d="M526 222 L666 172" pathLength="100" stroke="#ff6b9a" stroke-width="2.2" stroke-linecap="round" fill="none" class="flow" style="animation-delay:3.20s"/>
+  <path d="M542 110 L666 172" pathLength="100" stroke="rgba(255,255,255,0.13)" stroke-width="1" fill="none"/>
+  <path d="M542 110 L666 172" pathLength="100" stroke="#8b7bff" stroke-width="2.2" stroke-linecap="round" fill="none" class="flow" style="animation-delay:3.60s"/>
+</g>
+<circle cx="666" cy="172" r="66" fill="url(#halo)" class="halo"/>
+<g class="pop" style="animation-delay:0.30s">
+  <circle cx="666" cy="172" r="32" fill="url(#core)"/>
+  <circle cx="666" cy="172" r="31.5" fill="none" stroke="#ffffff" stroke-opacity=".35"/>
+  <text x="666" y="181" text-anchor="middle" class="sans" font-size="27" font-weight="700" fill="#ffffff">Σ</text>
+</g>
+<g class="pop" style="animation-delay:0.55s">
+    <rect x="628.5" y="45" width="75" height="26" rx="13" fill="#151d3d" stroke="rgba(255,255,255,0.12)"/>
+    <circle cx="643.5" cy="58" r="4" fill="#ffb547"/>
+    <text x="672" y="62.2" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#eef1ff">Hotels</text>
+  </g>
+  <g class="pop" style="animation-delay:0.63s">
+    <rect x="733" y="91" width="106" height="26" rx="13" fill="#151d3d" stroke="rgba(255,255,255,0.12)"/>
+    <circle cx="748" cy="104" r="4" fill="#ff6b9a"/>
+    <text x="792" y="108.2" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#eef1ff">Restaurants</text>
+  </g>
+  <g class="pop" style="animation-delay:0.71s">
+    <rect x="773" y="201" width="78" height="26" rx="13" fill="#151d3d" stroke="rgba(255,255,255,0.12)"/>
+    <circle cx="788" cy="214" r="4" fill="#8b7bff"/>
+    <text x="818" y="218.2" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#eef1ff">Events</text>
+  </g>
+  <g class="pop" style="animation-delay:0.79s">
+    <rect x="694" y="277" width="80" height="26" rx="13" fill="#151d3d" stroke="rgba(255,255,255,0.12)"/>
+    <circle cx="709" cy="290" r="4" fill="#2fd4b0"/>
+    <text x="740" y="294.2" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#eef1ff">Payroll</text>
+  </g>
+  <g class="pop" style="animation-delay:0.87s">
+    <rect x="564.5" y="279" width="67" height="26" rx="13" fill="#151d3d" stroke="rgba(255,255,255,0.12)"/>
+    <circle cx="579.5" cy="292" r="4" fill="#ffb547"/>
+    <text x="604" y="296.2" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#eef1ff">CRM</text>
+  </g>
+  <g class="pop" style="animation-delay:0.95s">
+    <rect x="482.5" y="209" width="87" height="26" rx="13" fill="#151d3d" stroke="rgba(255,255,255,0.12)"/>
+    <circle cx="497.5" cy="222" r="4" fill="#ff6b9a"/>
+    <text x="532" y="226.2" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#eef1ff">Voice AI</text>
+  </g>
+  <g class="pop" style="animation-delay:1.03s">
+    <rect x="499.5" y="97" width="85" height="26" rx="13" fill="#151d3d" stroke="rgba(255,255,255,0.12)"/>
+    <circle cx="514.5" cy="110" r="4" fill="#8b7bff"/>
+    <text x="548" y="114.2" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#eef1ff">Banking</text>
+  </g>
+</svg>

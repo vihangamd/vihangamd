@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="40" viewBox="0 0 132 40" role="img" aria-labelledby="t d">
+<title id="t">LinkedIn  ↗</title>
+<desc id="d">LinkedIn  ↗</desc>
+<style>
+  .sans{font-family:'Segoe UI Variable Display','Segoe UI',-apple-system,BlinkMacSystemFont,'Inter','Helvetica Neue',Arial,sans-serif}
+  .mono{font-family:ui-monospace,'SF Mono','Cascadia Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace}
+  .caps{text-transform:uppercase;letter-spacing:.2em}
+
+  @keyframes rise{from{transform:translateY(12px);opacity:0}to{transform:none;opacity:1}}
+  @keyframes fade{from{opacity:0}to{opacity:1}}
+  @keyframes pop{0%{transform:scale(.6);opacity:0}70%{transform:scale(1.06);opacity:1}100%{transform:scale(1);opacity:1}}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  @keyframes spinBack{to{transform:rotate(-360deg)}}
+  @keyframes drift{from{transform:translate(0,0)}to{transform:translate(-10px,6px)}}
+  @keyframes drift2{from{transform:translate(0,0)}to{transform:translate(6px,-6px)}}
+  @keyframes breathe{0%,100%{transform:scale(1);opacity:.9}50%{transform:scale(1.12);opacity:.55}}
+  @keyframes flow{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+  @keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
+  @keyframes eq{0%,100%{transform:scaleY(.35)}50%{transform:scaleY(1)}}
+  .rise{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
+  .fade{animation:fade .8s ease-out both}
+  .pop{transform-box:fill-box;transform-origin:center;animation:pop .55s cubic-bezier(.3,1.3,.5,1) both}
+  .blink{animation:blink 1.6s ease-in-out infinite}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs></defs>
+<rect x="0.5" y="0.5" width="131" height="39" rx="19.5" fill="rgba(16,22,51,0.018)" stroke="rgba(16,22,51,0.11)"/>
+<text x="66" y="25.5" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#101633">LinkedIn  ↗</text>
+</svg>
