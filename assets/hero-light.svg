@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="344" viewBox="0 0 880 344" role="img" aria-labelledby="t d">
 <title id="t">VMD, software engineer</title>
-<desc id="d">VMD, software engineer. I build software for hotels, restaurants and businesses, from the database up. 1,783 contributions in the last year. Stack: TypeScript · NestJS · Next.js · React · PostgreSQL · AWS. Around a core: Hotels, Restaurants, Events, Payroll, CRM, Voice AI, Banking.</desc>
+<desc id="d">VMD, software engineer. I build software for hotels, restaurants and businesses, from the database up. 1,773 contributions in the last year. Stack: TypeScript · NestJS · Next.js · React · PostgreSQL · AWS. Around a core: Hotels, Restaurants, Events, Payroll, CRM, Voice AI, Banking.</desc>
 <style>
   .sans{font-family:'Segoe UI Variable Display','Segoe UI',-apple-system,BlinkMacSystemFont,'Inter','Helvetica Neue',Arial,sans-serif}
   .mono{font-family:ui-monospace,'SF Mono','Cascadia Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace}
@@ -71,7 +71,7 @@
 
 <g class="rise" style="animation-delay:0.45s">
   <circle cx="53" cy="243" r="4.5" fill="#0e9a5f" class="blink"/>
-  <text x="66" y="247.5" class="sans" font-size="13.5" font-weight="500" fill="#101633">1,783 contributions in the last year</text>
+  <text x="66" y="247.5" class="sans" font-size="13.5" font-weight="500" fill="#101633">1,773 contributions in the last year</text>
 </g>
 <text x="48" y="290" class="mono fade" style="animation-delay:0.60s" font-size="12" fill="#566080">TypeScript · NestJS · Next.js · React · PostgreSQL · AWS</text>
 
